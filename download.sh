@@ -168,12 +168,12 @@ then
     download "Z3QKXo6LLoJ3vgx" "PandoraNet_Vertex_DUNEFD_HD_LowE_2_U_v04_12_00.pt"
     download "kJtmFPKI64r2Huk" "PandoraNet_Vertex_DUNEFD_HD_LowE_2_V_v04_12_00.pt"
     download "scWzdR0nBWRsYkL" "PandoraNet_Vertex_DUNEFD_HD_LowE_2_W_v04_12_00.pt"
-    download "35dY03D7b2e8ACR" "PandoraNet_Vertex_DUNEFD_VD_LowE_1_U_v04_12_00.pt"
-    download "5k9M9GmAmXoi34k" "PandoraNet_Vertex_DUNEFD_VD_LowE_1_V_v04_12_00.pt"
-    download "yeKvqFqJ3mpUFbz" "PandoraNet_Vertex_DUNEFD_VD_LowE_1_W_v04_12_00.pt"
-    download "DOZhZ2qf2D7oQNG" "PandoraNet_Vertex_DUNEFD_VD_LowE_2_U_v04_12_00.pt"
-    download "ZZOu0W1aiMMhC2e" "PandoraNet_Vertex_DUNEFD_VD_LowE_2_V_v04_12_00.pt"
-    download "tgDnPDVZY1LtJGm" "PandoraNet_Vertex_DUNEFD_VD_LowE_2_W_v04_12_00.pt"
+    download "SOOJywEixo6Ugqf" "PandoraNet_Vertex_DUNEFD_VD_LowE_1_U_v04_12_00.pt"
+    download "BiRQEMh06x45jVk" "PandoraNet_Vertex_DUNEFD_VD_LowE_1_V_v04_12_00.pt"
+    download "OieBQ3aWoYihX3T" "PandoraNet_Vertex_DUNEFD_VD_LowE_1_W_v04_12_00.pt"
+    download "7EzTrWoyv8NHhMN" "PandoraNet_Vertex_DUNEFD_VD_LowE_2_U_v04_12_00.pt"
+    download "4BrBK83JIe8j5wU" "PandoraNet_Vertex_DUNEFD_VD_LowE_2_V_v04_12_00.pt"
+    download "Ygl5W1X1DDskW7Z" "PandoraNet_Vertex_DUNEFD_VD_LowE_2_W_v04_12_00.pt"
   fi
 fi
 
