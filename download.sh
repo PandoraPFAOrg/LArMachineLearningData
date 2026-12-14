@@ -128,6 +128,8 @@ then
     download "qkW1lXTmHjG5kuy" "PandoraNet_ShowerMatching_DUNEFD_HD_Attn_v05_09_00.pt"
     download "CkqzQt6qonuje2G" "PandoraNet_ShowerMatching_DUNEFD_HD_Encoder_v05_09_00.pt"
     download "RgiqtNeuhUbX4X5" "PandoraNet_ShowerMatching_DUNEFD_HD_Sim_v05_09_00.pt"
+
+    download "m1ZHjWTPQaGOKyq" "PandoraNet_HitTrackShower_DUNEFD_HD_v05_10_02.pt"
   fi
 
   if [[ "$2" == "atmos" ]]
